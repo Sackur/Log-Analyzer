@@ -1,0 +1,4 @@
+2023-11-01 10:07:25, INFO, User logged in, user_id: 1234
+2023-11-01 10:08:05, ERROR, Failed to load resource, resource_id: 5678
+2023-11-01 10:09:15, INFO, User logged out, user_id: 1234
+2023-11-01 10:09:30, WARNING, High memory usage detected, process_id: 7890
